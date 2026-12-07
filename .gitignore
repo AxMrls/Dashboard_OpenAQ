@@ -1,0 +1,15 @@
+.streamlit/secrets.toml
+venv/
+.venv/
+__pycache__/
+*.csv
+token.txt
+respuesta*.json
+.env
+*.csv.gz
+*.csv.zip
+*.pem
+*.key
+.env.*
+.venv*/
+venv*/
