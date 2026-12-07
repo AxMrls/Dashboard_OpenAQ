@@ -120,7 +120,7 @@ def dashboard():
                    labels={"PM2.5": "PM2.5 (µg/m³)", "PM10": "PM10 (µg/m³)"},
                    title=f"Relación entre partículas • r = {correlation:.2f}" if pd.notna(correlation)
                    else "Relación entre partículas • correlación no disponible", **chart_colors),
-        px.line(daily, labels={"value": "µg/m³", "variable": "Partícula"},
+        px.line(daily, markers=True, labels={"value": "µg/m³", "variable": "Partícula"},
                 title=f"Mayor promedio diario de PM10 • {daily['PM10'].max():.1f} µg/m³",
                 **chart_colors),
     ]
